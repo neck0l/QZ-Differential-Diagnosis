@@ -1,0 +1,136 @@
+{
+ "Symptom.Disease.OrgansBleed": {
+  "requiredFlags": [
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Disease.OrgansFatHepatosis": {
+  "requiredFlags": [
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Disease.ParasiteWorms": {
+  "requiredFlags": [
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Disease.Tremor": {
+  "requiredFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands",
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Mixed.Aggression": {
+  "requiredFlags": [
+   "EQzAnimationFlag::Face"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Face"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Mixed.CompulsiveScratching": {
+  "requiredFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands",
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Mixed.CrampFingers": {
+  "requiredFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands",
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Mixed.HitAggression": {
+  "requiredFlags": [
+   "EQzAnimationFlag::Face"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Face"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Mixed.OrgansColorDiff": {
+  "requiredFlags": [
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Mixed.ParasiteLeeches": {
+  "requiredFlags": [
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Virus.InfectedCrawlers": {
+  "requiredFlags": [
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Virus.InvoluntaryGroaning": {
+  "requiredFlags": [],
+  "blockingFlags": [],
+  "customLogic": "{'ObjectName': \"BlueprintGeneratedClass'BP_GA_InvoluntaryGroaning_C'\", 'ObjectPath': '/Game/Data/Symptoms/SymptomsCustomLogic/BP_GA_InvoluntaryGroaning.0'}"
+ },
+ "Symptom.Virus.OrgansMold": {
+  "requiredFlags": [
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Virus.OrgansNecrosis": {
+  "requiredFlags": [
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "customLogic": null
+ },
+ "Symptom.Virus.RottenOrgans": {
+  "requiredFlags": [
+   "EQzAnimationFlag::OrgansHands"
+  ],
+  "blockingFlags": [
+   "EQzAnimationFlag::Hands"
+  ],
+  "customLogic": null
+ }
+}

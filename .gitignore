@@ -1,0 +1,30 @@
+# Local working tree: extracted game inputs, helper tools, build and QA outputs
+/work/
+/dist/
+*.jmap
+*.usmap
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Built helper tools and third-party source trees (clone UAssetAPI yourself, see README)
+/tools/UAssetAPI/
+/tools/**/bin/
+/tools/**/obj/
+
+# Proprietary runtime libraries (Oodle etc.) are never redistributed
+oo2core*.dll
+*.dll
+
+# Editors / OS
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,100 @@
+{
+ "1": {
+  "Normal": 20.79,
+  "Ill": 22.79,
+  "Virus": 31.73,
+  "QuarantineNormal": 9.65,
+  "QuarantineZombie": 15.04
+ },
+ "2": {
+  "Normal": 24.58,
+  "Ill": 20.62,
+  "Virus": 28.67,
+  "QuarantineNormal": 12.5,
+  "QuarantineZombie": 13.63
+ },
+ "3": {
+  "Normal": 24.28,
+  "Ill": 23.62,
+  "Virus": 27.7,
+  "QuarantineNormal": 10.53,
+  "QuarantineZombie": 13.87
+ },
+ "4": {
+  "Normal": 22.58,
+  "Ill": 21.83,
+  "Virus": 31.88,
+  "QuarantineNormal": 10.96,
+  "QuarantineZombie": 12.75
+ },
+ "5": {
+  "Normal": 21.41,
+  "Ill": 20.68,
+  "Virus": 30.32,
+  "QuarantineNormal": 12.71,
+  "QuarantineZombie": 14.87
+ },
+ "6": {
+  "Normal": 24.95,
+  "Ill": 23.04,
+  "Virus": 27.76,
+  "QuarantineNormal": 10.88,
+  "QuarantineZombie": 13.37
+ },
+ "7": {
+  "Normal": 22.0,
+  "Ill": 23.06,
+  "Virus": 28.0,
+  "QuarantineNormal": 11.9,
+  "QuarantineZombie": 15.05
+ },
+ "8": {
+  "Normal": 21.4,
+  "Ill": 24.79,
+  "Virus": 29.47,
+  "QuarantineNormal": 10.08,
+  "QuarantineZombie": 14.27
+ },
+ "9": {
+  "Normal": 23.68,
+  "Ill": 20.77,
+  "Virus": 31.15,
+  "QuarantineNormal": 10.07,
+  "QuarantineZombie": 14.32
+ },
+ "10": {
+  "Normal": 21.07,
+  "Ill": 21.11,
+  "Virus": 32.39,
+  "QuarantineNormal": 11.1,
+  "QuarantineZombie": 14.33
+ },
+ "11": {
+  "Normal": 21.71,
+  "Ill": 23.02,
+  "Virus": 30.24,
+  "QuarantineNormal": 11.73,
+  "QuarantineZombie": 13.29
+ },
+ "12": {
+  "Normal": 22.06,
+  "Ill": 21.03,
+  "Virus": 32.26,
+  "QuarantineNormal": 10.32,
+  "QuarantineZombie": 14.33
+ },
+ "13": {
+  "Normal": 20.75,
+  "Ill": 22.61,
+  "Virus": 30.88,
+  "QuarantineNormal": 12.86,
+  "QuarantineZombie": 12.9
+ },
+ "14": {
+  "Normal": 22.78,
+  "Ill": 21.94,
+  "Virus": 31.72,
+  "QuarantineNormal": 9.84,
+  "QuarantineZombie": 13.73
+ }
+}
