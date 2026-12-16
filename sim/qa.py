@@ -4,7 +4,7 @@ Runs full campaigns (default: 2500 Chicago, 1500 Miami, 1200 Endless) on
 work/qz/audit/compiled_model.json with and without animation-flag modeling and
 reports any violation of pool/tool/section/role/lock/flag invariants.
 """
-import os, sys, json, random, statistics
+import os, sys, json, random
 from collections import Counter, defaultdict
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _REPO = os.path.dirname(_HERE)

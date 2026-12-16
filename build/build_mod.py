@@ -6,7 +6,7 @@ company weights/curves, per-day role weights, count ranges, pool additions and
 weight spots), writes the edited JSON, and copies the original legacy pair
 (.uasset/.uexp) next to it so stage 2 can rebuild the legacy tree.
 """
-import json, os, shutil, copy, sys, subprocess, glob
+import json, os, shutil, copy, sys, glob
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _REPO = os.path.dirname(_HERE)
@@ -19,7 +19,6 @@ UAPI_DIR = P.UAPI_DIR
 PROBE_DIR = P.LEGACY_DIR
 BUILD = P.BUILD
 LEG_IN = P.LEG_IN      # unified original legacy tree (relative QZSim/Content/...)
-LEG_OUT = P.LEG_OUT    # unified edited legacy tree
 EDITED_JSON = P.EDITED_JSON
 MODEL = json.load(open(os.path.join(P.MODEL_DIR, 'baseline_model.json'), encoding='utf-8'))
 
@@ -27,9 +26,6 @@ MODEL = json.load(open(os.path.join(P.MODEL_DIR, 'baseline_model.json'), encodin
 import variants, sim_core as SC
 V = variants.revised_core()
 
-SYMPTOM_ASSETS = {}
-for tag, info in MODEL['symptoms'].items():
-    SYMPTOM_ASSETS[info['name']] = tag
 NEW13_TAGS = variants.NEW13_FLAT
 NEW13_ASSETS = [MODEL['symptoms'][t]['name'] for t in NEW13_TAGS]
 assert len(NEW13_ASSETS) == 13
@@ -334,7 +330,7 @@ def main():
         for sub in ('legacy_in', 'legacy_out', 'edited_json'):
             p = os.path.join(BUILD, sub)
             if os.path.exists(p): shutil.rmtree(p)
-    os.makedirs(LEG_IN, exist_ok=True); os.makedirs(LEG_OUT, exist_ok=True); os.makedirs(EDITED_JSON, exist_ok=True)
+    os.makedirs(LEG_IN, exist_ok=True); os.makedirs(EDITED_JSON, exist_ok=True)
     results = {}
 
     # assemble mappings

@@ -1,5 +1,4 @@
-import sys, random, statistics, math, json, os
-from collections import Counter, defaultdict
+import sys, random, statistics, os
 _HERE = os.path.dirname(os.path.abspath(__file__))
 if _HERE not in sys.path:
     sys.path.insert(0, _HERE)
@@ -75,7 +74,6 @@ def run_variant(variant, company='Chicago', days=range(1, 28), n_trials=1200, se
             'virus_p_cost2': (sum(1 for m in viruses if m['red_cost'] <= 2.0001) / len(viruses) if viruses else 0),
             'virus_hasred': (sum(1 for m in viruses if m['has_red']) / len(viruses) if viruses else 0),
             'virus_mean_sym': norm([m['n_uniq'] for m in viruses]),
-            'virus_mean_redcat': norm([sum(1 for t in set() ) for m in viruses]) if False else 0,
             'mean_ambig_total': norm([ambig(dr) for dr in recs]),
             'mean_ambig_orange': norm([sum(1 for m in dr if m['orange_only']) for dr in recs]),
             'mean_ill_orange': norm([sum(1 for m in dr if m['ill_orange']) for dr in recs]),

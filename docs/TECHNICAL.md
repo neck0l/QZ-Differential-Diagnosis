@@ -198,6 +198,8 @@ What the mod changes in Miami:
 .
 ├── README.md                    # project overview and quick start
 ├── LICENSE                      # MIT license
+├── .github/
+│   └── FUNDING.yml              # Ko-fi funding link
 ├── docs/
 │   └── TECHNICAL.md             # this document
 ├── .gitignore

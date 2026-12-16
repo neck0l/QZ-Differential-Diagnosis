@@ -2,7 +2,7 @@
 
 Uses the patched UAssetAPI fork through UAssetTool (see tools/README.md).
 """
-import os, glob, subprocess, shutil, json, sys
+import os, glob, subprocess, shutil, sys
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _REPO = os.path.dirname(_HERE)
@@ -31,7 +31,7 @@ for jf in sorted(glob.glob(os.path.join(EDITED, '*.json'))):
     rel = rel_by_asset[asset]
     out_dir = os.path.join(LEG_OUT, rel); os.makedirs(out_dir, exist_ok=True)
     out_ua = os.path.join(out_dir, asset + '.uasset')
-    r = subprocess.run(['dotnet', DLL, 'fromjson', jf, out_ua, 'VER_UE5_6', JMAP], capture_output=True, text=True, env=ENV)
+    r = subprocess.run([P.DOTNET, DLL, 'fromjson', jf, out_ua, 'VER_UE5_6', JMAP], capture_output=True, text=True, env=ENV)
     if r.returncode == 0 and os.path.exists(out_ua):
         ok += 1
     else:
