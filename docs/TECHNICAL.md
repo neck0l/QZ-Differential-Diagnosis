@@ -28,7 +28,7 @@ No new art, audio, animations, Blueprints or gameplay code. The mod replaces val
 
 ### 1. Daily queues roll instead of repeating
 
-**Base game.** In Chicago, the day asset sets the exact role weights for that day. The infected share swings from 20% on Day 1 to 100% on Day 8 and back, nine of 26 days have a missing core role, and Day 8's random role table is 100% infected (so the role-only model expects at least one all-infected queue per campaign). Miami and Endless roll the exact same queue size (8) every single day.
+**Base game.** In Chicago, the day asset sets the exact role weights for that day. The infected share swings from 40% on Day 1 up to 100% on Day 8 and down to 20% on Day 18, nine of 26 days have a missing core role, and Day 8's random role table is 100% infected (so the role-only model expects at least one all-infected queue per campaign). Miami and Endless roll the exact same queue size (8) every single day.
 
 **Mod.** Every playable day of all three campaigns gets its own role mix, count range and spotlight, and the result is dominated by queue RNG rather than by a fixed day table:
 
