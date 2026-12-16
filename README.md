@@ -6,7 +6,7 @@ A data-only overhaul for **Quarantine Zone: The Last Check** that replaces rigid
 [![Unreal Engine 5.7](https://img.shields.io/badge/Unreal%20Engine-5.7-0b5394?style=flat-square)](#)
 [![Version 1.0](https://img.shields.io/badge/version-1.0-4b5563?style=flat-square)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![NexusMods](https://img.shields.io/badge/NexusMods-QZ%3A%20Differential%20Diagnosis-da7e2b?style=flat-square)](https://www.nexusmods.com/games/quarantinezonethelastcheck/mods/39)
+[![NexusMods](https://img.shields.io/badge/NexusMods-QZ%3A%20Differential%20Diagnosis-da7e2b?style=flat-square)](https://www.nexusmods.com/quarantinezonethelastcheck/mods/39)
 
 ## Key Features
 
