@@ -413,8 +413,7 @@ Close the game and delete `QZSim\Content\Paks\DifferentialDiagnosis\`. The base 
 
 ## Mod compatibility
 
-- Tested alongside `BetterFlashlight`, `ResearchMultiplier` and `NoRaid`: no package overlap. These mods touch Blueprints / research data / defense logic (`BP_MultiFlashlight`, `DA_ResearchPoints`, `BP_DefenseManager`), while Differential Diagnosis only touches the 66 data assets listed above.
-- Compatible with any other mod that does not replace the same data assets. Do not combine with another mod that edits `DA_Company*`, `DAY_*`, `DA_Generator` or the 13 `DA_Symptom_*` assets; if two mods replace the same package, only one version can win.
+- Compatible with any other mod that does not override the same 66 data assets: `DA_Company*`, `DAY_*`, `DA_Generator` or the 13 `DA_Symptom_*` assets. If two mods replace the same package, only one version can win.
 - No dependencies on other mods and no load-order requirements.
 
 ## Credits and third-party tools
