@@ -124,3 +124,7 @@ docs/      TECHNICAL.md — full technical reference and deep-dive tables
 MIT License. See [LICENSE](LICENSE).
 
 *Unofficial fan-made mod for Quarantine Zone: The Last Check. Not affiliated with the game's developer or publisher.*
+
+---
+
+This mod is completely free and open-source. If you enjoy it and feel like buying me a coffee, you can optionally tip on [Ko-fi](https://ko-fi.com/neck0l) — zero pressure.
